@@ -75,6 +75,7 @@ h3.title {
   width: 5em;
 }
 img.logo {
+  margin: 0;
   height: 5em;
   width: 5em;
   object-fit: contain;
@@ -93,6 +94,7 @@ img.logo {
 }
 
 .link img {
+  margin: 0;
   color: #dedede;
   height: 1.5em;
   width: 1.5em;

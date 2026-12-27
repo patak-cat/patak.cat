@@ -27,19 +27,21 @@ defineProps({
   }
 }
 img {
+  margin: 0;
   width: 30%;
   height: 10rem;
   object-fit: cover;
   border-radius: 0.5rem 0 0 0.5rem;
 }
 
-@media (max-width: 1260px) {
+@media (max-width: 760px) {
   img {
     display: none;
   }
   .container {
-    margin-bottom: 0;
-    margin-top: 0;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
   }
 }
 </style>
