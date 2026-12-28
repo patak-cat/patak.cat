@@ -3,6 +3,26 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/sponsors.html",
+      "destination": "https://patak.dev/sponsors.html"
+    },
+    {
+      "source": "/blog/update.html",
+      "destination": "https://patak.dev/blog/update.html"
+    },
+    {
+      "source": "/blog/open-source-at-stackblitz.html",
+      "destination": "https://patak.dev/blog/open-source-at-stackblitz.html"
+    },
+    {
+      "source": "/blog/update.html",
+      "destination": "https://patak.dev/blog/update.html"
+    },
+    {
+      "source": "/npmx/converging-communities.html",
+      "destination": "https://patak.dev/npmx/converging-communities.html"
+    },
+    {
       "source": "/(.*)",
       "has": [
         {

@@ -13,21 +13,13 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'Blog', link: '/blog' },
-      { 
-        text: 'More', items: [
-          // { text: 'Projects', link: '/projects' },
-          { text: 'Talks', link: '/talks' },
-          { text: 'Sponsors', link: '/sponsors' },
-          { text: 'Resources', link: '/resources' },
-        ]
-      }
     ],
 
     sidebar: [],
     
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/patak-cat' },
-      { icon: 'bluesky', link: 'https://bsky.app/profile/patak.cat' },
+      { icon: 'github', link: 'https://github.com/patak-dev' },
+      { icon: 'bluesky', link: 'https://bsky.app/profile/patak.dev' },
     ],
 
     footer: {
