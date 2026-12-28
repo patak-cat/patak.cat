@@ -7,7 +7,7 @@
       "has": [
         {
           "type": "host",
-          "value": "dm.patak.cat"
+          "value": "dm.patak.dev"
         }
       ],
       "destination": "https://signal.me/#eu/USbSrA1yvaCxaj0uffUwdzNJUBkg77yhxj7NqNPUFfMtS2qOiflDFLMll2PfzKYf"
@@ -17,7 +17,7 @@
       "has": [
         {
           "type": "host",
-          "value": "chat.patak.cat"
+          "value": "chat.patak.dev"
         }
       ],
       "destination": "https://build.npmx.dev"
@@ -27,41 +27,41 @@
       "has": [
         {
           "type": "host",
-          "value": "social.patak.cat"
+          "value": "social.patak.dev"
         },
         {
           "type": "host",
-          "value": "bluesky.patak.cat"
+          "value": "bluesky.patak.dev"
         },
         {
           "type": "host",
-          "value": "bsky.patak.cat"
+          "value": "bsky.patak.dev"
         },
         {
           "type": "host",
-          "value": "atproto.patak.cat"
+          "value": "atproto.patak.dev"
         },
         {
           "type": "host",
-          "value": "at.patak.cat"
+          "value": "at.patak.dev"
         }
       ],
-      "destination": "https://bsky.app/profile/patak.cat"
+      "destination": "https://bsky.app/profile/patak.dev"
     },
     {
       "source": "/(.*)",
       "has": [
         {
           "type": "host",
-          "value": "github.patak.cat"
+          "value": "github.patak.dev"
         },
         {
           "type": "host",
-          "value": "gh.patak.cat"
+          "value": "gh.patak.dev"
         },
         {
           "type": "host",
-          "value": "git.patak.cat"
+          "value": "git.patak.dev"
         }
       ],
       "destination": "https://github.com/patak-cat"
@@ -71,7 +71,7 @@
       "has": [
         {
           "type": "host",
-          "value": "sponsor.patak.cat"
+          "value": "sponsor.patak.dev"
         }
       ],
       "destination": "https://github.com/sponsors/patak-cat"
@@ -81,7 +81,7 @@
       "has": [
         {
           "type": "host",
-          "value": "npm.patak.cat"
+          "value": "npm.patak.dev"
         }
       ],
       "destination": "https://npmx.dev/~patak"

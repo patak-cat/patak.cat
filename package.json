@@ -1,7 +1,7 @@
 {
   "name": "patak-cat",
   "version": "1.0.0",
-  "description": "patak.cat web",
+  "description": "patak.dev web",
   "main": "index.js",
   "scripts": {
     "dev": "vitepress dev",
